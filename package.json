@@ -1,5 +1,5 @@
 {
-  "name": "@ajv-validator/config",
+  "name": "@drylikov/config",
   "version": "0.5.0",
   "description": "Shared typescript, eslint and prettier configuration",
   "main": "index.js",
@@ -12,14 +12,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ajv-validator/config.git"
+    "url": "git+https://github.com/drylikov/config.git"
   },
-  "author": "Evgeny Poberezkin",
+  "author": "Denis Rylikov",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/ajv-validator/config/issues"
+    "url": "https://github.com/drylikov/config/issues"
   },
-  "homepage": "https://github.com/ajv-validator/config#readme",
+  "homepage": "https://github.com/drylikov/config#readme",
   "devDependencies": {
     "@typescript-eslint/eslint-plugin": "^7.3.1",
     "@typescript-eslint/parser": "^7.3.1",
