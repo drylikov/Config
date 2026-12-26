@@ -67,4 +67,4 @@ Run checks inside this repository:
 
 ## License
 
-[MIT](https://www.google.com/search?q=.%2FLICENSE) © [Denis Rylikov](https://github.com/drylikov)
+[MIT](./LICENSE) © [Denis Rylikov](https://github.com/drylikov)
