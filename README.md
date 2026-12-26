@@ -2,8 +2,10 @@
 
 > Shared TypeScript, ESLint, and Prettier configuration presets for clean, consistent JavaScript & TypeScript projects.
 
-[[https://img.shields.io/badge/license-MIT-blue.svg]](./LICENSE)
-[[https://img.shields.io/github/last-commit/drylikov/Config]](https://github.com/drylikov/Config/commits/drylikov)
+<p>
+  <a href="./LICENSE"><img src="[https://img.shields.io/badge/license-MIT-blue.svg](https://img.shields.io/badge/license-MIT-blue.svg)" alt="License: MIT" /></a>
+  <a href="[https://github.com/drylikov/Config/commits/drylikov](https://github.com/drylikov/Config/commits/drylikov)"><img src="[https://img.shields.io/github/last-commit/drylikov/Config](https://img.shields.io/github/last-commit/drylikov/Config)" alt="Last Commit" /></a>
+</p>
 
 ## What's Included
 
@@ -21,3 +23,50 @@ Install directly from GitHub:
 
 ```bash
 npm install --save-dev github:drylikov/Config
+```
+
+## Usage
+
+### ESLint
+
+In your `.eslintrc.js`:
+
+```javascript
+module.exports = {
+  extends: ["./node_modules/@drylikov/config/.eslintrc.js"],
+}
+```
+
+### Prettier
+
+In your `package.json`:
+
+```json
+{
+  "prettier": "@drylikov/config/prettierrc.json"
+}
+```
+
+### TypeScript
+
+In your `tsconfig.json`:
+
+```json
+{
+  "extends": "@drylikov/config/tsconfig.json"
+}
+```
+
+## Scripts
+
+Run checks inside this repository:
+
+- `npm run prettier:check` — verify formatting with Prettier
+- `npm run prettier:write` — auto-format Markdown, JSON, YAML, JS, and TS files
+- `npm run eslint` — lint TypeScript files in `src/`
+- `npm run tsc` — run TypeScript type-checking (`--noEmit`)
+- `npm test` — run Prettier, ESLint, and TypeScript checks together
+
+## License
+
+[MIT](./LICENSE) © [Denis Rylikov](https://github.com/drylikov)
