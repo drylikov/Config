@@ -1,5 +1,4 @@
 module.exports = {
-  files: ["*.js"],
   extends: ["eslint:recommended", "prettier"],
   parserOptions: {
     ecmaVersion: 2018,
