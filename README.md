@@ -2,8 +2,8 @@
 
 > Shared TypeScript, ESLint, and Prettier configuration presets for clean, consistent JavaScript & TypeScript projects.
 
-[https://img.shields.io/badge/license-MIT-blue.svg]
-[https://img.shields.io/github/last-commit/drylikov/Config]
+[License: MIT](https://www.google.com/search?q=.%2FLICENSE)
+[Last Commit](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fdrylikov%2FConfig%2Fcommits%2Fdrylikov)
 
 ## What's Included
 
@@ -67,4 +67,4 @@ Run checks inside this repository:
 
 ## License
 
-[MIT](./LICENSE) © [Denis Rylikov](https://github.com/drylikov)
+[MIT](https://www.google.com/search?q=.%2FLICENSE) © [Denis Rylikov](https://github.com/drylikov)
