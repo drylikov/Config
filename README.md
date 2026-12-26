@@ -3,8 +3,8 @@
 > Shared TypeScript, ESLint, and Prettier configuration presets for clean, consistent JavaScript & TypeScript projects.
 
 <p>
-  <a href="./LICENSE"><img src="[https://img.shields.io/badge/license-MIT-blue.svg](https://img.shields.io/badge/license-MIT-blue.svg)" alt="License: MIT" /></a>
-  <a href="[https://github.com/drylikov/Config/commits/drylikov](https://github.com/drylikov/Config/commits/drylikov)"><img src="[https://img.shields.io/github/last-commit/drylikov/Config](https://img.shields.io/github/last-commit/drylikov/Config)" alt="Last Commit" /></a>
+  [[https://img.shields.io/badge/license-MIT-blue.svg]](./LICENSE)
+  [[https://img.shields.io/github/last-commit/drylikov/Config]](https://github.com/drylikov/Config/commits/drylikov)
 </p>
 
 ## What's Included
