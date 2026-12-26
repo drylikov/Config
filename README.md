@@ -2,9 +2,6 @@
 
 > Shared TypeScript, ESLint, and Prettier configuration presets for clean, consistent JavaScript & TypeScript projects.
 
-[License: MIT](https://www.google.com/search?q=.%2FLICENSE)
-[Last Commit](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fdrylikov%2FConfig%2Fcommits%2Fdrylikov)
-
 ## What's Included
 
 | File | Purpose |
