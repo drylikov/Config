@@ -22,7 +22,10 @@ module.exports = {
     "@typescript-eslint/no-redundant-type-constituents": "error",
     "@typescript-eslint/no-shadow": "error",
     "@typescript-eslint/no-redeclare": "error",
-    "@typescript-eslint/no-base-to-string": ["error", { ignoredTypeNames: ["Error", "RegExp", "RegExpLike", "URL", "URLSearchParams"] }], // 1 instance
+    "@typescript-eslint/no-base-to-string": [
+      "error",
+      {ignoredTypeNames: ["Error", "RegExp", "RegExpLike", "URL", "URLSearchParams"]},
+    ],
     "@typescript-eslint/no-use-before-define": ["error", "nofunc"],
     "no-duplicate-imports": "off",
     "@typescript-eslint/default-param-last": "error",
