@@ -3,7 +3,7 @@
 <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT"></a>
 <a href="prettierrc.json"><img src="https://img.shields.io/badge/code_style-prettier-ff69b4.svg?logo=prettier&logoColor=white" alt="code style: prettier"></a>
 <a href="tsconfig.json"><img src="https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white" alt="TypeScript: strict"></a>
-<a href="https://github.com/drylikov/Config/commits"><img src="https://img.shields.io/github/last-commit/drylikov/Config" alt="Last commit"></a>
+<a href="https://github.com/drylikov/Config/actions/workflows/ci.yml"><img src="https://github.com/drylikov/Config/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
 
 > Shared TypeScript, ESLint, and Prettier configuration presets for clean, consistent JavaScript & TypeScript projects.
 
