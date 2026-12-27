@@ -4,20 +4,19 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![code style: prettier](https://img.shields.io/badge/code_style-prettier-ff69b4.svg?logo=prettier&logoColor=white)](.prettierrc.json)
 [![TypeScript: strict](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white)](tsconfig.json)
-[![Last commit](https://img.shields.io/github/last-commit/drylikov/Config)](https://github.com/drylikov/Config/commits)
 
 
 > Shared TypeScript, ESLint, and Prettier configuration presets for clean, consistent JavaScript & TypeScript projects.
 
 ## What's Included
 
-| File | Purpose |
-| --- | --- |
-| `.eslintrc.js` | Main TypeScript ESLint configuration extending `@typescript-eslint` and `prettier` |
-| `.eslintrc_js.js` | Base JavaScript ESLint rules reused by `.eslintrc.js` |
-| `.eslintignore` | Default ignore paths (`node_modules`, `dist`, `coverage`) |
+| File              | Purpose                                                                                                       |
+| ----------------- | ------------------------------------------------------------------------------------------------------------- |
+| `.eslintrc.js`    | Main TypeScript ESLint configuration extending `@typescript-eslint` and `prettier`                            |
+| `.eslintrc_js.js` | Base JavaScript ESLint rules reused by `.eslintrc.js`                                                         |
+| `.eslintignore`   | Default ignore paths (`node_modules`, `dist`, `coverage`)                                                     |
 | `prettierrc.json` | Prettier formatting rules (`semi: false`, `bracketSpacing: false`, `printWidth: 100`, `trailingComma: "es5"`) |
-| `tsconfig.json` | Strict TypeScript compiler preset targeting `ES2018` / `CommonJS` |
+| `tsconfig.json`   | Strict TypeScript compiler preset targeting `ES2018` / `CommonJS`                                             |
 
 ## Installation
 
