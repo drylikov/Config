@@ -1,9 +1,9 @@
 # Config
 
-[[https://img.shields.io/badge/License-MIT-blue.svg]](LICENSE)
-[[https://img.shields.io/badge/code_style-prettier-ff69b4.svg?logo=prettier&logoColor=white]](prettierrc.json)
-[[https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white]](tsconfig.json)
-[[https://img.shields.io/github/last-commit/drylikov/Config]](https://github.com/drylikov/Config/commits)
+<a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT"></a>
+<a href="prettierrc.json"><img src="https://img.shields.io/badge/code_style-prettier-ff69b4.svg?logo=prettier&logoColor=white" alt="code style: prettier"></a>
+<a href="tsconfig.json"><img src="https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white" alt="TypeScript: strict"></a>
+<a href="https://github.com/drylikov/Config/commits"><img src="https://img.shields.io/github/last-commit/drylikov/Config" alt="Last commit"></a>
 
 > Shared TypeScript, ESLint, and Prettier configuration presets for clean, consistent JavaScript & TypeScript projects.
 
